@@ -7,6 +7,11 @@ nav: true
 nav_order: 5
 ---
 
+### Deep Learning in AI Security – Frontier AI Security Forum (November 2026)
+
+A talk at the Frontier AI Security Forum about deep learning in AI security.
+The recording will be uploaded here soon.
+
 ### When AI Became AI Security – Technion AI Safety & Security Day (October 2026)
 
 A talk at the Technion's AI Safety & Security Day.  
