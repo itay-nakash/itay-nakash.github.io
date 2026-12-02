@@ -7,6 +7,10 @@ nav: true
 nav_order: 4
 ---
 
+### Winter 2026: Guest Lecturer, Technion - Topics in Adversarial Attacks on Deep Neural Networks
+
+- Role: Gave a guest lecture in _Topics in Adversarial Attacks on Deep Neural Networks_ (236207) during the Winter 2026 semester.
+
 ### 2024: Teaching Assistant, Technion - Methods in NLP
 
 - Role: Teaching Assistant for _Methods in NLP_, supporting both undergraduate and graduate students during the Winter 2023/24 semester.
